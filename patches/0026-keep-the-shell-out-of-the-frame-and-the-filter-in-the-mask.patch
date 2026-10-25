@@ -395,7 +395,7 @@ index 015e100..05d903a 100644
                  }
              }
              return;
-@@ -1959,6 +2111,69 @@ mod blue_light_tests {
+@@ -1959,7 +2111,70 @@ mod blue_light_tests {
              pw * ph
          );
      }
@@ -464,4 +464,5 @@ index 015e100..05d903a 100644
 +    }
  }
  
+ #[cfg(test)]
  mod direct_path_tests {
